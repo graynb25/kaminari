@@ -39,3 +39,6 @@ Thumbs.db
 # Local agent notes, not published
 AGENTS.md
 agent.md
+
+# Local agent workspace, never committed
+.opencode/
