@@ -5,6 +5,10 @@ existing vault notes or application behavior. This document describes the
 machine layer that sits beside the Obsidian vault, the guarantees it keeps and
 the gaps it still has.
 
+Adoption status: installed on main via PR #43 (67fb80e) and PR #44 (6788385).
+Main CI runs 50367258963 and 50371857273 succeeded. 8 knowledge tests pass;
+validate reports 5 match.
+
 ## 1. Why this layer exists
 
 The vault is a good human map: short distilled notes, a machine index and a hub
