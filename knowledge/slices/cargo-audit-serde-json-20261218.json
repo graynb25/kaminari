@@ -26,7 +26,7 @@
     "body_file": "knowledge/slices/cargo-audit-serde-json-20261218.body.md",
     "body_sha256": "c1b018bca744a38f70cc565b00cb83be2f57eaf717eea98b136efe2cf6467467",
     "cluster": "Cluster Verification evidence",
-    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .opencode\\skills\\kaminari-orientation\\vault-note.ps1 -VaultPath \"D:\\Data\\OBSD\\OpenChamber\\OpenChamber\" -ProjectFolderName \"Kaminari Project\" -NoteId \"cargo-audit-serde-json-20261218\" -Title \"Cargo audit serde_json update 2026-12-18\" -Tags \"security,dependency,audit,ci\" -Summary \"serde_json updated to 1.0.157 via PR #42.\" -Source \"PR #42 merge 3fca6ab\" -Evidence \"main CI run 50362115344 success and cargo audit\" -Cluster \"Cluster Verification evidence\" -BodyFile \"knowledge/slices/cargo-audit-serde-json-20261218.body.md\"",
+    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .opencode\\skills\\kaminari-orientation\\vault-note.ps1 -VaultRoot \"D:\\Data\\OBSD\\OpenChamber\\OpenChamber\" -ProjectFolder \"Kaminari Project\" -NoteId \"cargo-audit-serde-json-20261218\" -Title \"Cargo audit serde_json update 2026-12-18\" -Tags \"security,dependency,audit,ci\" -Summary \"serde_json updated to 1.0.157 via PR #42.\" -Source \"PR #42 merge 3fca6ab\" -Evidence \"main CI run 50362115344 success and cargo audit\" -Cluster \"Cluster Verification evidence\" -BodyFile \"knowledge/slices/cargo-audit-serde-json-20261218.body.md\"",
     "evidence": "main CI run 50362115344 success and cargo audit",
     "note_id": "cargo-audit-serde-json-20261218",
     "project_folder": "Kaminari Project",

@@ -1477,9 +1477,9 @@ def vault_command(params: dict) -> str:
     pieces = [
         "powershell -NoProfile -ExecutionPolicy Bypass -File",
         helper,
-        "-VaultPath",
+        "-VaultRoot",
         '"' + params["vault_root"] + '"',
-        "-ProjectFolderName",
+        "-ProjectFolder",
         '"' + params["project_folder"] + '"',
         "-NoteId",
         '"' + params["note_id"] + '"',
