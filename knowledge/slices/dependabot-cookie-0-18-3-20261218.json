@@ -1,0 +1,44 @@
+{
+  "claims": [
+    {
+      "confidence": "proven",
+      "key": "cookie.version",
+      "predicate": "equals",
+      "subject": "cookie crate",
+      "unit": "version",
+      "value": "0.18.3"
+    }
+  ],
+  "cluster": "Cluster Verification evidence",
+  "evidence": "PR #41 merge 2c2a084; PR checks passed and alert fixed",
+  "id": "dependabot-cookie-0-18-3-20261218",
+  "schema": "kaminari-slice-claim/v1",
+  "source": "PR #41 merge 2c2a084",
+  "summary": "Cookie crate updated to 0.18.3 via PR #41.",
+  "tags": [
+    "security",
+    "dependency",
+    "dependabot",
+    "alert-23"
+  ],
+  "title": "Dependabot cookie 0.18.3 update 2026-12-18",
+  "vault": {
+    "body_file": "knowledge/slices/dependabot-cookie-0-18-3-20261218.body.md",
+    "body_sha256": "749a323f5b8ad3a222c434e22371e5e76007dee0cd68a1f5d50c88bd8c9f6767",
+    "cluster": "Cluster Verification evidence",
+    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .opencode\\skills\\kaminari-orientation\\vault-note.ps1 -VaultPath \"D:\\Data\\OBSD\\OpenChamber\\OpenChamber\" -ProjectFolderName \"Kaminari Project\" -NoteId \"dependabot-cookie-0-18-3-20261218\" -Title \"Dependabot cookie 0.18.3 update 2026-12-18\" -Tags \"security,dependency,dependabot,alert-23\" -Summary \"Cookie crate updated to 0.18.3 via PR #41.\" -Source \"PR #41 merge 2c2a084\" -Evidence \"PR #41 merge 2c2a084; PR checks passed and alert fixed\" -Cluster \"Cluster Verification evidence\" -BodyFile \"knowledge/slices/dependabot-cookie-0-18-3-20261218.body.md\"",
+    "evidence": "PR #41 merge 2c2a084; PR checks passed and alert fixed",
+    "note_id": "dependabot-cookie-0-18-3-20261218",
+    "project_folder": "Kaminari Project",
+    "source": "PR #41 merge 2c2a084",
+    "summary": "Cookie crate updated to 0.18.3 via PR #41.",
+    "tags": [
+      "security",
+      "dependency",
+      "dependabot",
+      "alert-23"
+    ],
+    "title": "Dependabot cookie 0.18.3 update 2026-12-18",
+    "vault_root": "D:\\Data\\OBSD\\OpenChamber\\OpenChamber"
+  }
+}

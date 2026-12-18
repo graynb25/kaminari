@@ -15,6 +15,10 @@ src-tauri/lib/*
 *.sqlite-wal
 kaminari-data/
 .kaminari/
+.knowledge/
+__pycache__/
+*.pyc
+.pytest_cache/
 
 # OS and editor
 .DS_Store
