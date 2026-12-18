@@ -1,0 +1,42 @@
+{
+  "claims": [
+    {
+      "confidence": "proven",
+      "key": "version",
+      "predicate": "equals",
+      "subject": "Kaminari version",
+      "unit": "version",
+      "value": "0.30.1"
+    }
+  ],
+  "cluster": "Cluster Verification evidence",
+  "evidence": "docs trace PR; CI runs 50362115344, 50367258963, 50371857273 success",
+  "id": "docs-trace-20261218",
+  "schema": "kaminari-slice-claim/v1",
+  "source": "docs/ENGINEERING-NOTES.md",
+  "summary": "Docs and vault brought current with the recent commit trace.",
+  "tags": [
+    "docs",
+    "trace",
+    "verification"
+  ],
+  "title": "Docs and vault trace 2026-12-18",
+  "vault": {
+    "body_file": "knowledge/slices/docs-trace-20261218.body.md",
+    "body_sha256": "5b714105b00b20c3ea26bba1282731681ffa990339ec2af0ef80d7a2916d6e6c",
+    "cluster": "Cluster Verification evidence",
+    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .opencode\\skills\\kaminari-orientation\\vault-note.ps1 -VaultRoot \"D:\\Data\\OBSD\\OpenChamber\\OpenChamber\" -ProjectFolder \"Kaminari Project\" -NoteId \"docs-trace-20261218\" -Title \"Docs and vault trace 2026-12-18\" -Tags \"docs,trace,verification\" -Summary \"Docs and vault brought current with the recent commit trace.\" -Source \"docs/ENGINEERING-NOTES.md\" -Evidence \"docs trace PR; CI runs 50362115344, 50367258963, 50371857273 success\" -Cluster \"Cluster Verification evidence\" -BodyFile \"knowledge/slices/docs-trace-20261218.body.md\"",
+    "evidence": "docs trace PR; CI runs 50362115344, 50367258963, 50371857273 success",
+    "note_id": "docs-trace-20261218",
+    "project_folder": "Kaminari Project",
+    "source": "docs/ENGINEERING-NOTES.md",
+    "summary": "Docs and vault brought current with the recent commit trace.",
+    "tags": [
+      "docs",
+      "trace",
+      "verification"
+    ],
+    "title": "Docs and vault trace 2026-12-18",
+    "vault_root": "D:\\Data\\OBSD\\OpenChamber\\OpenChamber"
+  }
+}

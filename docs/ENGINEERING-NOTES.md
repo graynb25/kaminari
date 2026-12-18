@@ -767,3 +767,21 @@ What we measured. Fetched the file over HTTPS and parsed it with Python. Count w
 What we shipped. Mapping is now in `docs/EXTENSION-API.md` under registry compatibility. `pkg` maps to our extension id. `apk` plus `version` and `code` map to our artifact name and update check. `sources[]` maps to rows with TEXT ids, never INTEGER, never float. Import validates digits only and keeps the string end to end, Rust to JSON to TS. Native registry adds `downloadUrl`, `sha256`, `signature`. Legacy rows install as sideloaded until signed. `torrent: 1` needs explicit opt in and stays off by default.
 
 The Sources page now fetches the index live, renders 250 packages with a filter and 60 card batches, and stores selected entries in SQLite as metadata. No APK download, no package execution. A live load on 2026-11-08 returned all 250 packages; the app rendered them at 1440 width without a stall.
+
+
+## 2026-12-18 Security fixes, knowledge layer and trace
+
+Context. After v0.30.1, main carried an open Dependabot alert for cookie 0.18.2
+and cargo audit failed on serde_json 1.0.154. The local knowledge layer was added
+in two PRs. This note records the trace for orientation.
+
+What we measured and shipped:
+- Failing main CI run 50350615308 failed at cargo audit on serde_json 1.0.154.
+- PR #41 (2c2a084875a60419e051c14ac955a253ba112179) bumped cookie from 0.18.2 to 0.18.3 for alert #23 (GHSA-8wcq-xq25-7fhm, CVE-2026-140014).
+- PR #42 (3fca6ab9de41f5f8b3e4f05aeee56024ce48b87a) updated serde_json to 1.0.157 for RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659. Main CI run 50362115344 succeeded.
+- PR #43 (67fb80ee0023f7642014ef6bd2ef86d4f98fae6b) added the local knowledge layer. Main CI run 50367258963 succeeded.
+- PR #44 (6788385914a3290ae2eb8cbd0728d2d75de4b4d9) corrected the vault helper parameter names in the slice command. Main CI run 50371857273 succeeded.
+- Knowledge layer: 8 standard library tests pass. validate reports 5 match (version 0.30.1, migration.file 0008_airing_schedule.sql, cookie.version 0.18.3, serde_json.version 1.0.157, knowledge.tests 8). FTS5 available; embeddings not installed.
+- Commit trace: tag v0.30.1 is 8e8209fe75d78693ac1bab4e0e7988aed679eef9; docs record 775d1afb3e17b903656f107c8d05275d42cc402a; PR #41 2c2a084; PR #42 3fca6ab; PR #43 67fb80e; PR #44 6788385.
+
+The latest signed release remains v0.30.1. These changes are on main only; no new tag, installer, feed or signed release was produced.

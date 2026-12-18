@@ -2,6 +2,12 @@
 
 Every visible change gets a line here. Keep lines short and specific.
 
+## Unreleased
+
+- Security: update `cookie` to 0.18.3 for alert #23 (GHSA-8wcq-xq25-7fhm, CVE-2026-140014)
+- Security: update `serde_json` to 1.0.157 for RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659
+- Tooling: add local knowledge layer (tools/knowledge, docs, ignored .knowledge store)
+
 ## 0.30.1 - 2026-11-22
 
 - Sources: Mangayomi shim passes `originalUrl` through, so master playlists keep audio; installed sources pick up the current shim at load without a reinstall

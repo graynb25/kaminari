@@ -136,3 +136,11 @@ Clean Windows Sandbox result, 2026-11-12, 0.29.0: `clean_before=True`; the sandb
 Clean Windows Sandbox result, 2026-11-13, 0.30.0: `clean_before=True`; the sandbox image could not register WebView2, so the pass used the host portable WebView2 runtime; 0.29.0 installed and launched; database created; 0.30.0 installed and launched; marker and database survived; 0.29.0 rollback with marker and database intact; both database copies were schema 4 with 17 tables and `airing_schedule`; no sandbox processes remained. A full Hyper-V VM pass was not run.
 
 Clean Windows Sandbox result, 2026-11-22, 0.30.1: `clean_before=True`; the runtime was copied into the sandbox from the host portable WebView2 folder; 0.30.0 installed and launched; marker created; 0.30.1 installed and launched; 0.30.0 rollback launched; the marker value `sandbox-0.30.1` survived every step; the 0.30.0, 0.30.1 and rollback database copies were each schema 4 with 17 tables when read with their WAL; no sandbox processes remained. A full Hyper-V VM pass was not run.
+
+
+## Post-release maintenance 2026-12-18
+
+- Merged security PR #41 (2c2a084, cookie 0.18.3, alert #23) and PR #42 (3fca6ab, serde_json 1.0.157) on main.
+- Merged knowledge layer PR #43 (67fb80e) and PR #44 (6788385) on main.
+- Main CI runs 50362115344, 50367258963 and 50371857273 succeeded.
+- No new tag, installer, feed or signed release was produced. Latest signed release remains v0.30.1.
